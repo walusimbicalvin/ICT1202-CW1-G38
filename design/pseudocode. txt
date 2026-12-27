@@ -1,0 +1,44 @@
+
+START
+
+INPUT payment_amount
+INPUT promotion_day
+
+IF payment_amount is not a whole number OR payment_amount < 500 OR payment_amount > 5000000 THEN
+    OUTPUT "Rejected: Payment amount must be a whole number from 500 to 5,000,000 UGX."
+    OUTPUT "No slip is printed."
+
+ELSE IF promotion_day != 1 AND promotion_day != 0 THEN
+    OUTPUT "Rejected: Promotion day must be 1 or 0."
+    OUTPUT "No slip is printed."
+
+ELSE
+
+    IF payment_amount < 10000 THEN
+        SET fee = 0
+    ELSE IF payment_amount < 100000 THEN
+        SET fee = 500
+    ELSE IF payment_amount < 1000000 THEN
+        SET fee = 1500
+    ELSE
+        SET fee = 3000
+    END IF
+
+    SET total_paid = payment_amount + fee
+
+    IF promotion_day = 1 THEN
+        SET cashback = payment_amount * 0.01
+    ELSE
+        SET cashback = 0
+    END IF
+
+    OUTPUT payment_amount
+    OUTPUT fee
+    OUTPUT total_paid
+    OUTPUT cashback
+
+    PRINT transaction_slip
+
+END IF
+
+END
