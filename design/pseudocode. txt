@@ -1,5 +1,8 @@
-
-START
+GROUP 38 – CASE 38
+MOBILE MONEY CHARGES
+Prepared by: Shukuran Nabaleke
+Role: Pseudocode Writer
+START 
 
 INPUT payment_amount
 INPUT promotion_day
