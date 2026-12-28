@@ -2,6 +2,7 @@ DESIGN DECISIONS
 ICT 1202 – COURSEWORK ONE
 CASE 38 – VERSION G
 GROUP 38
+Prepared by Mwase Mutesi Kevine
 
 Decision 1: How to store money amounts
 
