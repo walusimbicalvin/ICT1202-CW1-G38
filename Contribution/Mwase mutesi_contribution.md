@@ -33,9 +33,9 @@ I participated in testing the program to check:
 
 ## 4. Main Commits
 
-- [Insert actual commit ID] – Added README documentation.
-- [Insert actual commit ID] – Added Design Decisions documentation.
-- [Insert actual commit ID] – Added individual contribution statement.
+- Commit ID  [58558c212769f28bc4809cb5c7c1411468a79853] – Added README documentation.
+- commit ID – Added Design Decisions documentation.
+- commit Id [ – Added individual contribution statement.
 
 ## 5. Challenges and Lessons Learned
 
