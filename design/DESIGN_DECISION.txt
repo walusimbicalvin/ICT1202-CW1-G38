@@ -1,0 +1,52 @@
+DESIGN DECISIONS
+ICT 1202 – COURSEWORK ONE
+CASE 38 – VERSION G
+GROUP 38
+
+Decision 1: How to store money amounts
+
+We chose: int (integer).
+
+We also considered: float.
+
+Why: All money amounts are in whole Uganda shillings. Using integers avoids unnecessary decimal calculations and rounding errors.
+
+Decision 2: How to select transaction fees
+
+We chose: if, else-if and else statements.
+
+We also considered: switch statements.
+
+Why: Transaction fees depend on ranges of payment amounts rather than fixed category codes. If-else-if is more suitable for comparing ranges.
+
+Decision 3: How to store transaction rates
+
+We chose: Named constants using const int.
+
+We also considered: Using ordinary variables.
+
+Why: Transaction limits and fees are fixed. Constants prevent accidental changes during program execution.
+
+Decision 4: How to validate payment amounts
+
+We chose: Check the minimum and maximum payment before calculating charges.
+
+We also considered: Calculating first and checking afterwards.
+
+Why: Checking inputs first prevents invalid transactions from producing incorrect receipts.
+
+Decision 5: How to calculate cashback
+
+We chose: Calculate cashback separately as 1% of the payment amount on promotion days.
+
+We also considered: Deducting cashback from the total paid.
+
+Why: The client's rules require cashback to be displayed separately and not deducted from total paid.
+
+Decision 6: How to handle invalid promotion inputs
+
+We chose: Accept only 1 or 0 using conditional statements.
+
+We also considered: Accepting any non-zero value as Yes.
+
+Why: The client's instructions specifically require 1 for Yes and 0 for No. Other values must be rejected.
