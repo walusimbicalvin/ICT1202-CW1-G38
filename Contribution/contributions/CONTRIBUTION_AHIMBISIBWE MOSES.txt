@@ -1,0 +1,8 @@
+Name: Ahimbisibwe Moses
+Registration number: VU-DIT-2607-1072-DAY
+Group: G38 
+Course: ICT1202
+
+My contribution:
+   1) I helped in writing the C codes of the project by doing the first part which was input 1 and input 2 
+   2) I helped in pushing some folders to the repository for example the src folder 
