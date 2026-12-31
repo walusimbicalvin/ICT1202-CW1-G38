@@ -104,5 +104,27 @@ int main(void)
 
     totalPaid = amount + fee;
     netCost = totalPaid - cashback;
+    
+    /* Own extensions: date and time, and a receipt number */
+    now = time(NULL);
+    strftime(dateText, sizeof(dateText), "%d/%m/%Y %H:%M:%S", localtime(&now));
+
+    printf("\n========================================\n");
+    printf("         MERCHANT PAYMENT SLIP\n");
+    printf("========================================\n");
+    printf("%-18s MP%d-%ld\n", "Receipt No:", GROUP_NUMBER, (long)now);
+    printf("%-18s %s\n", "Date:", dateText);
+    printf("----------------------------------------\n");
+    printf("%-18s UGX %10d\n", "Payment amount:", amount);
+    printf("%-18s UGX %10d\n", "Fee:", fee);
+    printf("%-18s UGX %10d\n", "Total paid:", totalPaid);
+    printf("----------------------------------------\n");
+    printf("%-18s UGX %10d\n", "Cashback:", cashback);
+    printf("%-18s UGX %10d\n", "Net cost to you:", netCost);
+    printf("========================================\n");
+    printf("      Thank you for your payment.\n");
+
+    return 0;
+}
 
 
