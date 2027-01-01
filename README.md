@@ -38,8 +38,9 @@ RUZINDANA SUZAN -Problem Analyst
 SHUKURAN NABAKELE - Pseudocode 
 KYAGABA NIMOROD THEOPHILUS - flowchart
 AHIMBISIWHE MOSES - coder
-IBRAHIM NASSIR - problem analyst 
-
+IBRAHIM NASSIR - problem analyst
+NAMULEME CAROLINE - flowchart 
+IRINATWE JORDAN NOBLE - tester
 
 HOW TO COMPILE AND RUN:
 1. Open code blocks
