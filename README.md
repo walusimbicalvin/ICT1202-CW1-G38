@@ -41,10 +41,9 @@ KYAGABA NIMOROD THEOPHILUS - flowchart
 
 
 HOW TO COMPILE AND RUN:
-1. Open dev-c++
+1. Open code blocks
 2. Open the cw1_g38.c file.
-3. Compile the program.
-4. Run the program.
+3. Build and run
 5. Enter the requested transaction information.
 
 OWN EXTENSIONS:
