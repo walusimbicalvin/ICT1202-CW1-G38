@@ -38,7 +38,7 @@ RUZINDANA SUZAN -Problem Analyst
 SHUKURAN NABAKELE - Pseudocode 
 KYAGABA NIMOROD THEOPHILUS - flowchart
 AHIMBISIWHE MOSES - coder
-IBRAHIM - problem analyst 
+IBRAHIM NASSIR - problem analyst 
 
 
 HOW TO COMPILE AND RUN:
