@@ -1,0 +1,156 @@
+
+GROUP 38 – CASE 38
+MOBILE MONEY CHARGES – VERSION G
+TESTING DOCUMENTATION
+
+Prepared by: Shukuran Nabaleke
+Role: Pseudocode Writer
+Testing method: Manual desk-checking of the pseudocode
+
+
+1. INTRODUCTION
+
+This document records the test cases used to check the Group 38 Mobile Money Charges pseudocode. The tests check valid payment amounts, transaction-fee bands, promotional cashback, and rejection of invalid inputs.
+
+
+2. TEST CASES
+
+Test Case 1: Minimum valid payment amount
+
+Input:
+- Payment amount: UGX 500
+- Promotion day: 0
+
+Expected result:
+- Input is accepted.
+- Transaction fee: UGX 0
+- Total paid: UGX 500
+- Cashback: UGX 0
+- Transaction slip is printed.
+
+Desk-check result:
+- The pseudocode gives the expected result.
+- Status: PASS
+
+
+Test Case 2: Payment amount below UGX 10,000 with promotion
+
+Input:
+- Payment amount: UGX 9,999
+- Promotion day: 1
+
+Expected result:
+- Input is accepted.
+- Transaction fee: UGX 0
+- Total paid: UGX 9,999
+- Cashback: UGX 99.99 (1% of UGX 9,999)
+- Transaction slip is printed.
+
+Desk-check result:
+- The pseudocode gives the expected result.
+- Status: PASS
+
+
+Test Case 3: Payment amount at UGX 10,000
+
+Input:
+- Payment amount: UGX 10,000
+- Promotion day: 1
+
+Expected result:
+- Input is accepted.
+- Transaction fee: UGX 500
+- Total paid: UGX 10,500
+- Cashback: UGX 100
+- Transaction slip is printed.
+
+Desk-check result:
+- The pseudocode gives the expected result.
+- Status: PASS
+
+
+Test Case 4: Payment amount in the UGX 10,000 to below UGX 100,000 band
+
+Input:
+- Payment amount: UGX 99,999
+- Promotion day: 0
+
+Expected result:
+- Input is accepted.
+- Transaction fee: UGX 500
+- Total paid: UGX 100,499
+- Cashback: UGX 0
+- Transaction slip is printed.
+
+Desk-check result:
+- The pseudocode gives the expected result.
+- Status: PASS
+
+
+Test Case 5: Payment amount at UGX 100,000
+
+Input:
+- Payment amount: UGX 100,000
+- Promotion day: 1
+
+Expected result:
+- Input is accepted.
+- Transaction fee: UGX 1,500
+- Total paid: UGX 101,500
+- Cashback: UGX 1,000
+- Transaction slip is printed.
+
+Desk-check result:
+- The pseudocode gives the expected result.
+- Status: PASS
+
+
+Test Case 6: Invalid payment amount
+
+Input:
+- Payment amount: UGX 400
+- Promotion day: 1
+
+Expected result:
+- Payment is rejected because it is below the minimum of UGX 500.
+- An error message is displayed.
+- No transaction slip is printed.
+
+Desk-check result:
+- The pseudocode rejects the invalid payment amount.
+- Status: PASS
+
+
+Test Case 7: Invalid promotion-day entry
+
+Input:
+- Payment amount: UGX 20,000
+- Promotion day: 2
+
+Expected result:
+- Payment is rejected because promotion day must be 1 or 0.
+- An error message is displayed.
+- No transaction slip is printed.
+
+Desk-check result:
+- The pseudocode rejects the invalid promotion-day entry.
+- Status: PASS
+
+
+3. TESTING OBSERVATIONS
+
+- The minimum valid payment amount is UGX 500.
+- Payment amounts must be whole numbers and must not exceed UGX 5,000,000.
+- Promotion day must be entered as 1 (Yes) or 0 (No).
+- The transaction fee changes according to the payment amount band.
+- Cashback is 1% of the payment amount when promotion day is 1.
+- Cashback is zero when promotion day is 0.
+- Invalid input is rejected and no transaction slip is printed.
+
+
+4. CONCLUSION
+
+The manual desk-checks show that the pseudocode follows the stated payment validation, transaction-fee, total-payment and cashback rules for the test cases above. Invalid payment amounts and invalid promotion-day entries are rejected. The pseudocode is therefore consistent with the expected logic for these test cases.
+
+Note: These are manual desk-check results for the pseudocode, not results from running a completed C program.
+c
