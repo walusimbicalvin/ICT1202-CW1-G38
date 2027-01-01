@@ -2,7 +2,7 @@ ICT 1202 – COURSEWORK ONE
 
 Repository: https://github.com/walusimbicalvin/ICT1202-CW1-G38.git
 Final tag: cw1-final
-Commit ID: [Insert the full commit ID]
+Commit ID: 7aaccc1a307c164ec6727fb3c7b6140b02730aa2
 Prepared by Mwase Mutesi Kevine
 
 PROJECT NAME: Mobile Money Merchant Payment System
