@@ -37,6 +37,7 @@ AKANKUNDA SHEENAH - Problem Analyst
 RUZINDANA SUZAN -Problem Analyst
 SHUKURAN NABAKELE - Pseudocode 
 KYAGABA NIMOROD THEOPHILUS - flowchart
+AHIMBISIWHE MOSES - coder
 
 
 
